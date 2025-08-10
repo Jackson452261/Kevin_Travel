@@ -167,6 +167,7 @@ const Blog = () => {
             >
               <div className="relative">
                 <img
+               onContextMenu={(e) => e.preventDefault()}
                   src={post.image}
                   alt={post.title}
                   className="w-full h-64 object-cover"

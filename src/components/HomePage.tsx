@@ -299,6 +299,7 @@ const HomePage = () => {
               <article key={post.id} className="bg-white rounded-xl shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 overflow-hidden">
                 <div className="relative">
                   <img 
+                  onContextMenu={(e) => e.preventDefault()}
                     src={post.image} 
                     alt={post.title}
                     className="w-full h-64 object-cover"

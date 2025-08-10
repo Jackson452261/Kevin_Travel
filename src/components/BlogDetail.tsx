@@ -156,6 +156,7 @@ const Images = ({ imgIndex, images }) => {
       {images.map((imgSrc, idx) => (
         <motion.div
           key={idx}
+          onContextMenu={(e) => e.preventDefault()} // 禁止右鍵
           style={{
             backgroundImage: `url(${imgSrc})`,
             backgroundSize: "cover",
